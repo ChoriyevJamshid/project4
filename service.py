@@ -8,14 +8,14 @@ class Parser:
         self.base_url = "https://www.nytimes.com"
         self.category = category
 
-    def __get_soup(self):
-
-        url = self.base_url + "/international/section/" + self.category
-        response = requests.get(url=url)
-
-        soup = BeautifulSoup(response.text, "html.parser")
-
-        return soup
+    # def __get_soup(self):
+    #
+    #     url = self.base_url + "/international/section/" + self.category
+    #     response = requests.get(url=url)
+    #
+    #     soup = BeautifulSoup(response.text, "html.parser")
+    #
+    #     return soup
 
     def parse(self):
 
